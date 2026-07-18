@@ -1,0 +1,12 @@
+{
+  "name": "aiagent-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "npx playwright test",
+    "mcp": "npx @playwright/mcp@latest"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.0"
+  }
+}
